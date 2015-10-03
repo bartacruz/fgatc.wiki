@@ -1,4 +1,4 @@
-Planned/ToDo
+# Planned Features
 
 [x] Enhance METAR loading and caching.
 

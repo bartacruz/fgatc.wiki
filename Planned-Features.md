@@ -1,5 +1,3 @@
-# Planned Features
-
 [x] Enhance METAR loading and caching.
 
 [x] List of pilots on map (and click-to-pan to the pilot, of course!)
